@@ -2,9 +2,10 @@
   "title": "Copilot: What Does Your License Cover and what not.",
   "slug": "copilot-what-does-your-license-cover-and-what-not",
   "date": "2026-11-23",
-  "category": "AI",
-  "primaryCategory": "AI",
+  "category": "Microsoft Copilot",
+  "primaryCategory": "Microsoft Copilot",
   "categories": [
+    "Microsoft Copilot",
     "AI"
   ],
   "level": "Intermediate",
